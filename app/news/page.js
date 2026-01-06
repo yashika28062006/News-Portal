@@ -1,4 +1,4 @@
-export const revalidate = 60; // re-generate every 60 seconds
+export const revalidate = 60; 
 
 async function getNews() {
   const res = await fetch('https://jsonplaceholder.typicode.com/posts');
